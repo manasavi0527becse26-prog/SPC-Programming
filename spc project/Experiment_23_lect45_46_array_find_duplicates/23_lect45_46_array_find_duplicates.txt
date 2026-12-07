@@ -1,0 +1,2 @@
+Practical Number: 23
+Aim: Given an array of integers, find all the duplicates in the array.
